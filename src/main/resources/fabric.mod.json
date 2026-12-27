@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "baoplus",
+  "version": "${version}",
+  "name": "BAO PLUS",
+  "description": "BAO PLUS Auto Totem client mod for Minecraft 1.21.1.",
+  "authors": ["BAO PLUS"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.baoplus.BaoPlusClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
